@@ -22,6 +22,12 @@
     "chip_pcm_renderer.js",
     "chip_worklet_transport.js",
     "custom_fx.js",
+    "fm21290.js",
+    "fm21290_algorithms.js",
+    "fm21290_instrument.js",
+    "fm21290_modulation.js",
+    "fm21290_pitch_envelope.js",
+    "fm21290_synth.js",
     "gameboy_operations.js",
     "gameboy_runtime_synth.js",
     "gameboy_timed_client.js",
@@ -165,6 +171,7 @@
     "playground_dx7_inspector.js",
     "playground_dx7_worklet.js",
     "playground_execution.js",
+    "playground_fm21290.js",
     "playground_gameboy.js",
     "playground_gameboy_audio.js",
     "playground_gameboy_worklet.js",
@@ -431,7 +438,9 @@
     "msfa_dx7/src/sysex.js",
     "msfa_dx7/src/preset.js"
   ],
-  "javascriptChips": [],
+  "javascriptChips": [
+    "fm21290"
+  ],
   "additionalInstruments": [
     "dx7",
     "snes"

@@ -94,8 +94,8 @@
     },
     {
       "path": "segapsg-sdk/catalog/source_inventory.json",
-      "bytes": 157268,
-      "sha256": "fc055c2b3445afd9c102f9a6e750a480dc86eab3d19ebba60edb7a862f79b2c3"
+      "bytes": 157608,
+      "sha256": "d792fd6a4af18d4df77e875d71ac7799291a7f121c9b7c6f1c8acca1f847f1d0"
     },
     {
       "path": "segapsg-sdk/docs/chip-differences.md",
@@ -109,8 +109,8 @@
     },
     {
       "path": "segapsg-sdk/RELEASE-MANIFEST.json",
-      "bytes": 73659,
-      "sha256": "83c0adec744e8ddd04cbf733c6e83460bc5ff69eff39d7d772f4df454ca5f1cf"
+      "bytes": 74398,
+      "sha256": "692f337c90b13ec4dfd9c405cd8c900743882377ae14cfcc7cce985c8319a5b1"
     },
     {
       "path": "segapsg-sdk/scripts/build_segapsg_wasm.sh",
@@ -130,12 +130,12 @@
     {
       "path": "segapsg-sdk/sdk.json",
       "bytes": 305,
-      "sha256": "48b53d9cfee9ee7f8f9c6501fce6edfd5c530bd1e9878c8523285d4a7aaac2cf"
+      "sha256": "54708c79c36126dedbf5e147538b578555c7c755ff69c1062b8fcbe11f905deb"
     },
     {
       "path": "segapsg-sdk/soundchip-sdk.json",
-      "bytes": 1845,
-      "sha256": "b2c97fa6b743d2b3e55493bb2ae6a2f189db2df566194b94b5802f6bdf05f1bc"
+      "bytes": 2937,
+      "sha256": "461699bbcd121e090df97b345a414d1a4ada2d3a000c6ad37a38203e0a3e14b1"
     },
     {
       "path": "segapsg-sdk/vendor/tetorica_sega_psg/LICENSE",
@@ -169,13 +169,13 @@
     },
     {
       "path": "SEGAPSG.json",
-      "bytes": 6765,
-      "sha256": "c7317a3228a157c374a82fa1d0665a95cc39fd14e6cd39f582a14a7697594149"
+      "bytes": 7915,
+      "sha256": "42b9c327c8bc08af810d441d59c6c0a78664ed0dea12db8f33cc2a10b37a7c2d"
     },
     {
       "path": "ym2413-sdk/catalog/source_inventory.json",
-      "bytes": 157268,
-      "sha256": "fc055c2b3445afd9c102f9a6e750a480dc86eab3d19ebba60edb7a862f79b2c3"
+      "bytes": 157608,
+      "sha256": "d792fd6a4af18d4df77e875d71ac7799291a7f121c9b7c6f1c8acca1f847f1d0"
     },
     {
       "path": "ym2413-sdk/docs/chip-differences.md",
@@ -189,8 +189,8 @@
     },
     {
       "path": "ym2413-sdk/RELEASE-MANIFEST.json",
-      "bytes": 73659,
-      "sha256": "83c0adec744e8ddd04cbf733c6e83460bc5ff69eff39d7d772f4df454ca5f1cf"
+      "bytes": 74398,
+      "sha256": "692f337c90b13ec4dfd9c405cd8c900743882377ae14cfcc7cce985c8319a5b1"
     },
     {
       "path": "ym2413-sdk/scripts/build_ym2413_wasm.sh",
@@ -210,12 +210,12 @@
     {
       "path": "ym2413-sdk/sdk.json",
       "bytes": 305,
-      "sha256": "48b53d9cfee9ee7f8f9c6501fce6edfd5c530bd1e9878c8523285d4a7aaac2cf"
+      "sha256": "54708c79c36126dedbf5e147538b578555c7c755ff69c1062b8fcbe11f905deb"
     },
     {
       "path": "ym2413-sdk/soundchip-sdk.json",
-      "bytes": 1845,
-      "sha256": "b2c97fa6b743d2b3e55493bb2ae6a2f189db2df566194b94b5802f6bdf05f1bc"
+      "bytes": 2937,
+      "sha256": "461699bbcd121e090df97b345a414d1a4ada2d3a000c6ad37a38203e0a3e14b1"
     },
     {
       "path": "ym2413-sdk/vendor/tetorica_sega_psg/LICENSE",
@@ -249,13 +249,13 @@
     },
     {
       "path": "ym2413-sdk/vendor/ymfm/ymfm_adpcm.cpp",
-      "bytes": 22040,
-      "sha256": "74e5ded129ea7e532112e5b637d0a7bd4e127fd83331f1fac32011723051d4e0"
+      "bytes": 26540,
+      "sha256": "d2767f26790d4ff68b6ef3c472d21de4838effbbe7cad4dc36f0b374c2b6359a"
     },
     {
       "path": "ym2413-sdk/vendor/ymfm/ymfm_adpcm.h",
-      "bytes": 13752,
-      "sha256": "5933691971493b853a9be443f6e6fd74f63869aa21225f66dd89fc20de20914d"
+      "bytes": 15141,
+      "sha256": "b691d6bfd5d627561e5a8ee44dbf6a4a02cce37b43b8d7248228e6438e0a7811"
     },
     {
       "path": "ym2413-sdk/vendor/ymfm/ymfm_fm.h",
@@ -264,8 +264,8 @@
     },
     {
       "path": "ym2413-sdk/vendor/ymfm/ymfm_fm.ipp",
-      "bytes": 59507,
-      "sha256": "aaf9e663d706aa4d5df828bb97b71a7ba75aea77ae9636cd07edb3754aa2eae6"
+      "bytes": 59684,
+      "sha256": "a2a75104ea1d21097be06e1b8ec82d4f5d491c015c245fb1ef56e99a4e830962"
     },
     {
       "path": "ym2413-sdk/vendor/ymfm/ymfm_misc.cpp",
@@ -279,8 +279,8 @@
     },
     {
       "path": "ym2413-sdk/vendor/ymfm/ymfm_opl.cpp",
-      "bytes": 67501,
-      "sha256": "6f0c68b4d7126f63231b889e12489732088d129c99aa4aa61a1d2d085bc1f501"
+      "bytes": 68278,
+      "sha256": "7c54d79bf931b386f318c8678f41d11043b99ded6049993bdd75635becfd1309"
     },
     {
       "path": "ym2413-sdk/vendor/ymfm/ymfm_opl.h",
@@ -289,8 +289,8 @@
     },
     {
       "path": "ym2413-sdk/vendor/ymfm/ymfm_opm.cpp",
-      "bytes": 17474,
-      "sha256": "ecb9262d2294ca241e536cfefb1b8196a565036af0047867761778b48fb86940"
+      "bytes": 17567,
+      "sha256": "8b6e79f388ae6ffc3a4fb9ebe6b7356318ead3dfb9215b65741b6cc109cba8b8"
     },
     {
       "path": "ym2413-sdk/vendor/ymfm/ymfm_opm.h",
@@ -299,8 +299,8 @@
     },
     {
       "path": "ym2413-sdk/vendor/ymfm/ymfm_opn.cpp",
-      "bytes": 68238,
-      "sha256": "0babc16706b0039ea5e515e8672373ad0b567d93b3cdd58d18af664e179888f2"
+      "bytes": 68935,
+      "sha256": "cb97515399d87ab97f1b103c13065c1fb11e71552e4e77392bfbae62048926f4"
     },
     {
       "path": "ym2413-sdk/vendor/ymfm/ymfm_opn.h",
@@ -324,8 +324,8 @@
     },
     {
       "path": "ym2413-sdk/vendor/ymfm/ymfm_opz.cpp",
-      "bytes": 28628,
-      "sha256": "9df7d0abc85beb49c1f54597b0d05058fd4d06cad970e4bee3fff05fc520d273"
+      "bytes": 28721,
+      "sha256": "62f004468a089e55b5fba99245b18eb2e6de242e1fc788d9f81317f57c49d839"
     },
     {
       "path": "ym2413-sdk/vendor/ymfm/ymfm_opz.h",
@@ -334,8 +334,8 @@
     },
     {
       "path": "ym2413-sdk/vendor/ymfm/ymfm_pcm.cpp",
-      "bytes": 21684,
-      "sha256": "3099d770b876dcdcb8a4c15df48fcc3475f22eca5a144b66581bfa7ebbf499ab"
+      "bytes": 21800,
+      "sha256": "336cd0c227fe4f3ec7c8afe21e41323cca7e5913c2c284e4a01e4244f068c082"
     },
     {
       "path": "ym2413-sdk/vendor/ymfm/ymfm_pcm.h",
@@ -374,8 +374,8 @@
     },
     {
       "path": "YM2413.json",
-      "bytes": 14997,
-      "sha256": "607c41b6fb173879677323a4b86ca7fff9bfba9dbe32cc7df1c4dd37cf67465b"
+      "bytes": 16147,
+      "sha256": "4c663aa32851ef7742ed45a0e79d1f77d75b4cbfbc4547bb3a6de715989cb2c9"
     }
   ]
 }

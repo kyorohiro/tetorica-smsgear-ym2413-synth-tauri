@@ -10,6 +10,8 @@
     "docs/js/chip_worklet_transport.js",
     "docs/js/custom_fx.js",
     "docs/js/fds_audio.js",
+    "docs/js/fm21290.js",
+    "docs/js/fm21290_algorithms.js",
     "docs/js/huc6280_operations.js",
     "docs/js/huc6280_timed_client.js",
     "docs/js/huc6280_timed_state.js",
@@ -216,8 +218,8 @@
     {
       "path": "js/adpcm_b_sample.js",
       "sourcePath": "docs/js/adpcm_b_sample.js",
-      "bytes": 7109,
-      "sha256": "6cd2346c09713427384f14c152c03b2334928f10e618184a521790a7e9815f93",
+      "bytes": 7781,
+      "sha256": "616e80162180173f5ece40127c40c3009abc59de143cf7c962860374810f2829",
       "localImports": []
     },
     {
@@ -294,6 +296,22 @@
       "sourcePath": "docs/js/fds_audio.js",
       "bytes": 5112,
       "sha256": "a40594267909ec49f07897913877e3e27aee345ed783f8044d7f5f6e13c09ee9",
+      "localImports": []
+    },
+    {
+      "path": "js/fm21290.js",
+      "sourcePath": "docs/js/fm21290.js",
+      "bytes": 8653,
+      "sha256": "a047ce8309ccaa1742d271a6d5d40fb650d63192e8bb6b890addcd910a2440d1",
+      "localImports": [
+        "./fm21290_algorithms.js"
+      ]
+    },
+    {
+      "path": "js/fm21290_algorithms.js",
+      "sourcePath": "docs/js/fm21290_algorithms.js",
+      "bytes": 1676,
+      "sha256": "01f1cc66d544242cf468619d62f1138b3104056b7eec8c03b396d6f6e2855708",
       "localImports": []
     },
     {
@@ -715,8 +733,8 @@
     {
       "path": "js/playground_code_runtime.js",
       "sourcePath": "docs/js/playground_code_runtime.js",
-      "bytes": 29907,
-      "sha256": "9bcb1b9268fa0e4fdf5aa8506d889dfca3be21ed27c0f90c6f168bd9b4339b9b",
+      "bytes": 31323,
+      "sha256": "3591bcb94db9ef91dac23b7a5a4013b9498237046f807e2cf667e8258def9c30",
       "localImports": [
         "./megasynth-fm-presets.js",
         "./native_fx.js",
@@ -741,17 +759,18 @@
     {
       "path": "js/playground_dx7.js",
       "sourcePath": "docs/js/playground_dx7.js",
-      "bytes": 10267,
-      "sha256": "5937b29957d616a2b2b63f99f3a4a11e4fe01c5ea7999fab1f90e7b3e84bac9d",
+      "bytes": 10524,
+      "sha256": "d518847ce8fdc5f56fa608f68b923b2efecdedf0436ac001e37d5d2b9fde1f5f",
       "localImports": [
+        "./fm21290.js",
         "./msfa_dx7/src/preset.js"
       ]
     },
     {
       "path": "js/playground_dx7_audio.js",
       "sourcePath": "docs/js/playground_dx7_audio.js",
-      "bytes": 5721,
-      "sha256": "d1a16d9fa10425dc0c5b9485ad92a307a04c5ff20b1fbb9f9b06ae097ac8bffc",
+      "bytes": 4815,
+      "sha256": "85fb420932a58c3714876fcb08343e2dd57aa2ad25e045078922bc1398f15598",
       "localImports": []
     },
     {
@@ -886,8 +905,8 @@
     {
       "path": "js/playground_performance_processor.js",
       "sourcePath": "docs/js/playground_performance_processor.js",
-      "bytes": 34705,
-      "sha256": "6255ae232c5ccde88af56d86144ef76b52918a47ec97be130b5dd94180f3fc8b",
+      "bytes": 35181,
+      "sha256": "99edc243505371fbfba1a4866f3fb4a6e8f19efde318681fda4656e056c12310",
       "localImports": [
         "./playground_performance_queue.js"
       ]
@@ -1067,8 +1086,8 @@
     {
       "path": "js/playground_ym2151_audio.js",
       "sourcePath": "docs/js/playground_ym2151_audio.js",
-      "bytes": 2851,
-      "sha256": "69033d8c8b6c1ad09438986d3a52957685766f707ec6330e28c7901fc6d27910",
+      "bytes": 2896,
+      "sha256": "e86149f438b5a68c0e5652524c8ab63b5e7bfc22adb7d6da099aa47dd2ab34d9",
       "localImports": [
         "./playground_audio_endpoint.js?v=y8950-adpcm-ui-1"
       ]
@@ -1513,15 +1532,15 @@
     {
       "path": "js/soundchip_mixer.js",
       "sourcePath": "docs/js/soundchip_mixer.js",
-      "bytes": 26367,
-      "sha256": "c041315110e9b98119c37cea04b1c4bea308fb52cb591b53101e1e61213eb5bb",
+      "bytes": 26371,
+      "sha256": "9ca40aa5deb3bfe77943d403003465daa364c110fe4471c4d80719075ba266ad",
       "localImports": []
     },
     {
       "path": "js/soundchip_mixer_presets.js",
       "sourcePath": "docs/js/soundchip_mixer_presets.js",
-      "bytes": 3296,
-      "sha256": "7d254801a2856cd0ce5262e45496efdc85c756e7b7d74e00b56f4ff13dbf7d6d",
+      "bytes": 3285,
+      "sha256": "5c0ed11874d84c879def73ffe2ea5baf8858cfd88b9d9ef82e3ee43dfe5d479d",
       "localImports": []
     },
     {
@@ -1626,8 +1645,8 @@
     {
       "path": "js/vgm_file.js",
       "sourcePath": "docs/js/vgm_file.js",
-      "bytes": 3428,
-      "sha256": "2539d82ea2b17f5d37b7f66e88bcc948acda4d906613358c14a1bd102c36bf48",
+      "bytes": 4439,
+      "sha256": "d783b36c048455722b6fd102838e1bd64032bec4e71bb58fe0e199ada1e33d35",
       "localImports": []
     },
     {
@@ -1783,8 +1802,8 @@
     {
       "path": "js/ym2612vgm.js",
       "sourcePath": "docs/js/ym2612vgm.js",
-      "bytes": 117637,
-      "sha256": "1587950d955d577262a11e754f533133b8194d65272e740c8b48b9f3b465e06b",
+      "bytes": 126794,
+      "sha256": "483634c23d44e4870159597843a454046b818ec8251bf457189281a2c7447078",
       "localImports": [
         "./opn_fm_vgm.js"
       ]
@@ -1792,8 +1811,8 @@
     {
       "path": "playground/playground_cassette.js",
       "sourcePath": "docs/playground/playground_cassette.js",
-      "bytes": 14751,
-      "sha256": "685f14c303706e60f27809b2c53d84003e356d1ce774df523475799b245a3346",
+      "bytes": 15027,
+      "sha256": "f1db45389873ae03f34cc237678fce9f2f8babe2cbeed19ab83cb8c83cafa7cf",
       "localImports": [
         "./vendor/fflate.js"
       ]
@@ -1824,19 +1843,19 @@
     {
       "path": "playground/playground_monaco.js",
       "sourcePath": "docs/playground/playground_monaco.js",
-      "bytes": 23109,
-      "sha256": "f3ca7d8ed7b1e080d969b9cf6910d0219d6e94e9dfde8c665a5d839237fe84ea",
+      "bytes": 24383,
+      "sha256": "fee17e18446cc438ed24d7549f66e0d60bb96e54d434f7c6e8e25d2de54e6eb0",
       "localImports": [
         "./playground_declarations.js?v=ps1-vab-api-1",
-        "./playground_monaco_completion.js?v=ps1-vab-api-1",
-        "./playground_monaco_definitions.js?v=sid-timed-1"
+        "./playground_monaco_completion.js?v=fm2610-code-monaco-1",
+        "./playground_monaco_definitions.js?v=vsu-monaco"
       ]
     },
     {
       "path": "playground/playground_monaco_completion.js",
       "sourcePath": "docs/playground/playground_monaco_completion.js",
-      "bytes": 45033,
-      "sha256": "ca6c6bf3acb8d1a5fc4246fc0e598b5603d221610353f8c063e0ed43249f5f49",
+      "bytes": 45274,
+      "sha256": "462dda6b2590377573c10fe535aff9788cea3e7804881821bdfe15879b125a02",
       "localImports": [
         "../js/megasynth-fm-presets.js"
       ]
@@ -1844,8 +1863,8 @@
     {
       "path": "playground/playground_monaco_definitions.js",
       "sourcePath": "docs/playground/playground_monaco_definitions.js",
-      "bytes": 32068,
-      "sha256": "604bde1eed90c72584ec6b97ff8521ce4b007955d88e83f6447f750d27d3d46a",
+      "bytes": 32074,
+      "sha256": "1871a79cc42a2fca0bc3f991a04483479672562369692e2e37ea2aa1d247c3a1",
       "localImports": []
     },
     {
@@ -2120,8 +2139,8 @@
     {
       "path": "synth/synth_code_controls.js",
       "sourcePath": "docs/synth/synth_code_controls.js",
-      "bytes": 24399,
-      "sha256": "ca88288e72e3df425b6b4d20b0a0d7d266bba5b25ae5606e958857f49c30b6ef",
+      "bytes": 25184,
+      "sha256": "9fc03ec3ac716f3f0bd087d2d302332b6881dbd2821ee5a53f420a4fb8b0912c",
       "localImports": [
         "../playground/playground_monaco.js?v=synth-code-types-1&huc-source=2&sdsp-source=1",
         "./synth_code_declarations.js?v=megacd-cdda-1"
@@ -2130,8 +2149,8 @@
     {
       "path": "synth/synth_code_declarations.js",
       "sourcePath": "docs/synth/synth_code_declarations.js",
-      "bytes": 9200,
-      "sha256": "c8c530687ca9eaa9ab0ed9b65caf5752b90e0e0784b2b2dd6894fd1f1d9700d7",
+      "bytes": 9219,
+      "sha256": "c550de6d1ab2dd8d8b3f21bd14ead496065673e433b9966cf702be4e422a165b",
       "localImports": []
     },
     {
@@ -2156,8 +2175,8 @@
     {
       "path": "synth/synth_controls.js",
       "sourcePath": "docs/synth/synth_controls.js",
-      "bytes": 12385,
-      "sha256": "b272a8dc01c20abc6fa74c667b95846403777111102cd0a42e1154273756ea16",
+      "bytes": 14553,
+      "sha256": "e6578394892ed21a07a4b3cd1e16ac7e6ae6a25be0be189ca2a8eddd864c2eec",
       "localImports": []
     },
     {
@@ -2186,8 +2205,8 @@
     {
       "path": "synth/synth_output_visualizer.js",
       "sourcePath": "docs/synth/synth_output_visualizer.js",
-      "bytes": 3763,
-      "sha256": "1c210952b3d517c26d512f09a76911aa980617ef4849f8df63f0330d6b840af9",
+      "bytes": 5047,
+      "sha256": "efef54d8dc98b449ee3b408c276d32958bb2d58770d57d01ba677b89d0516725",
       "localImports": []
     },
     {
@@ -2280,6 +2299,6 @@
       ]
     }
   ],
-  "version": "0.100.1",
+  "version": "ymfm-3057ed7",
   "minified": false
 }

@@ -1,3 +1,4 @@
+import {validRegister} from './fm21290.js';
 /** Direct Main/logic-Worker client for the Playground DX7 AudioWorklet. */
 import {validatePreset, validateOperator, validateOperators} from './msfa_dx7/src/preset.js';
 const REQUEST_TIMEOUT_MS = 15000;
@@ -143,7 +144,7 @@ export function createDx7Client(port, initial = {}, lifecycle = {}) {
       assertUsable(); validatePreset(preset);
       await requestState('setPreset', [structuredClone(preset)]);
     },
-    /** Patch OP1..6. Level/frequency edits also affect this patch's sounding
+    /** Patch OP1..6. Level, frequency and operator envelope edits also affect this patch's sounding
      * notes and release tails. Other operator parameters affect future notes.
      * @param {1|2|3|4|5|6} operator
      * @param {import('./msfa_dx7/src/preset.js').DX7OperatorParams} params */
@@ -180,6 +181,12 @@ export function createDx7Client(port, initial = {}, lifecycle = {}) {
       },()=>{
         if(pendingSelection===revision){pendingSelection=0;selectedVoice=observedSelection;}
       });
+    },
+    writeRegister(address, value) {
+      assertUsable();
+      validRegister(address);
+      midiInteger(value, 'Register data', 255);
+      send('writeRegister', [address, value]);
     },
     /** @param {number} note @param {number} [velocity] */
     noteOn(note, velocity = 100) {
